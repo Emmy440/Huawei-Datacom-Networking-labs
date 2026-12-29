@@ -1,0 +1,52 @@
+
+OSPF SINGLE AREA 0 - ROUTING TABLE VERIFICATION
+
+Platform: Huawei eNSP
+Routing Protocol: OSPF
+OSPF Process: 1
+Area: 0.0.0.0
+
+========================================
+LAN1-RTR ROUTING TABLE
+========================================
+
+Command:
+display ip routing-table protocol ospf
+
+Destination: 192.168.2.0/24
+Protocol: OSPF
+Preference: 10
+Cost: 2
+Next Hop: 10.0.0.2
+Outgoing Interface: GigabitEthernet0/0/0
+
+Explanation:
+LAN1-RTR dynamically learned the LAN2 network
+through LAN2-RTR using OSPF.
+
+========================================
+LAN2-RTR ROUTING TABLE
+========================================
+
+Command:
+display ip routing-table protocol ospf
+
+Destination: 192.168.1.0/24
+Protocol: OSPF
+Preference: 10
+Cost: 2
+Next Hop: 10.0.0.1
+Outgoing Interface: GigabitEthernet0/0/0
+
+Explanation:
+LAN2-RTR dynamically learned the LAN1 network
+through LAN1-RTR using OSPF.
+
+========================================
+VERIFICATION RESULT
+========================================
+
+LAN1 learned 192.168.2.0/24 through OSPF.
+LAN2 learned 192.168.1.0/24 through OSPF.
+
+Remote network route exchange: SUCCESSFUL
