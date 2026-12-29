@@ -1,0 +1,41 @@
+
+OSPF SINGLE AREA 0 - NEIGHBOUR VERIFICATION
+
+Platform: Huawei eNSP
+Routing Protocol: OSPF
+OSPF Process ID: 1
+Area: 0.0.0.0
+
+========================================
+LAN1-RTR
+========================================
+
+Router ID: 1.1.1.1
+Neighbour Router ID: 2.2.2.2
+Neighbour IP Address: 10.0.0.2
+Interface: GigabitEthernet0/0/0
+Neighbour State: FULL
+
+Designated Router (DR): 10.0.0.1
+Backup Designated Router (BDR): 10.0.0.2
+
+========================================
+LAN2-RTR
+========================================
+
+Router ID: 2.2.2.2
+Neighbour Router ID: 1.1.1.1
+Neighbour IP Address: 10.0.0.1
+Interface: GigabitEthernet0/0/0
+Neighbour State: FULL
+
+Designated Router (DR): 10.0.0.1
+Backup Designated Router (BDR): 10.0.0.2
+
+========================================
+VERIFICATION RESULT
+========================================
+
+OSPF Neighbour Adjacency: SUCCESSFUL
+Neighbour State: FULL on both routers
+OSPF Area: 0.0.0.0
