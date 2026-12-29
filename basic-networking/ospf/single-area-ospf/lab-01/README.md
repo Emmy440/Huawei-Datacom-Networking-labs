@@ -23,7 +23,7 @@ The network consists of:
 - 2 Ethernet switches
 - 2 PCs
 
-![OSPF Network Topology](topology.png)
+![OSPF Network Topology](ospf_topology.jpg)
 
 ## 4. IP Addressing Scheme
 
