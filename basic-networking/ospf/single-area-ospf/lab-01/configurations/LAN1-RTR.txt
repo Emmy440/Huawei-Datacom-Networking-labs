@@ -1,0 +1,13 @@
+
+sysname LAN1-RTR
+
+interface GigabitEthernet0/0/0
+ ip address 10.0.0.1 255.255.255.252
+
+interface GigabitEthernet0/0/1
+ ip address 192.168.1.254 255.255.255.0
+
+ospf 1 router-id 1.1.1.1
+ area 0.0.0.0
+  network 10.0.0.0 0.0.0.3
+  network 192.168.1.0 0.0.0.255
