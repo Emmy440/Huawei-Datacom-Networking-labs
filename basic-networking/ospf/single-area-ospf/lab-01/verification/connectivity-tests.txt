@@ -1,0 +1,48 @@
+
+OSPF SINGLE AREA 0 - CONNECTIVITY TESTING
+
+Platform: Huawei eNSP
+Test Type: End-to-End Connectivity
+
+========================================
+TEST 1: LAN1-PC TO LAN2-PC
+========================================
+
+Source IP: 192.168.1.1
+Destination IP: 192.168.2.1
+Source Gateway: 192.168.1.254
+
+Packets Transmitted: 5
+Packets Received: 5
+Packet Loss: 0%
+
+Result: SUCCESSFUL
+
+========================================
+TEST 2: LAN2-PC TO LAN1-PC
+========================================
+
+Source IP: 192.168.2.1
+Destination IP: 192.168.1.1
+Source Gateway: 192.168.2.254
+
+Packets Transmitted: 5
+Packets Received: 5
+Packet Loss: 0%
+
+Result: SUCCESSFUL
+
+========================================
+FINAL CONNECTIVITY ASSESSMENT
+========================================
+
+LAN1 to LAN2: SUCCESSFUL
+LAN2 to LAN1: SUCCESSFUL
+
+Bidirectional communication: VERIFIED
+Packet Loss: 0%
+
+Conclusion:
+Both end devices successfully communicated
+across different LAN networks using OSPF
+dynamic routing.
