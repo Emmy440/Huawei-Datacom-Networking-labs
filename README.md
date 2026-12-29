@@ -36,16 +36,32 @@ The repository will progressively cover:
 ## Repository Structure
 
 ```text
-datacom-networking-labs/
+Huawei-Datacom-Networking-labs/
 │
 ├── README.md
 │
 ├── basic-networking/
+│   ├── README.md
+│   └── ospf/
+│       └── README.md
+│
+├── ospf/
+│   └── single-area-ospf/
+│       └── lab-01/
+│           ├── README.md
+│           ├── ospf_topology.jpg
+│           ├── configurations/
+│           │   ├── LAN1-RTR.txt
+│           │   └── LAN2-RTR.txt
+│           └── verification/
+│               ├── ospf-neighbors.txt
+│               ├── routing-table.txt
+│               └── connectivity-tests.txt
+│
 ├── ip-addressing/
 ├── vlan-configuration/
 ├── routing/
 └── troubleshooting/
-```
 
 ## Learning Objectives
 
